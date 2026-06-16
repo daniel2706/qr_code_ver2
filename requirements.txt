@@ -1,0 +1,6 @@
+streamlit>=1.46,<2
+pandas>=2.2,<3
+qrcode[pil]>=8.0,<9
+Pillow>=10,<12
+reportlab>=4.2,<5
+pywin32>=308; platform_system == "Windows"
